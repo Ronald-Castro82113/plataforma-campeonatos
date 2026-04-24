@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <header class="bg-white/80 backdrop-blur-md border-b border-slate-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-8 py-4 flex flex-col md:flex-row justify-between items-center gap-6">
+            
+            <div class="flex items-center gap-4">
+                <div class="h-10 w-10 bg-slate-900 rounded-xl flex items-center justify-center shadow-lg shadow-slate-200">
+                    <span class="text-white font-black text-xl italic">P</span>
+                </div>
+                <div>
+                    <h1 class="text-lg font-[800] tracking-tighter text-slate-900 leading-none uppercase italic">
+                        Puná Digital <span class="text-indigo-600">Sports</span>
+                    </h1>
+                    <div class="flex items-center gap-2 mt-1">
+                        <span class="h-1.5 w-1.5 bg-emerald-500 rounded-full animate-pulse"></span>
+                        <p class="text-[9px] uppercase tracking-[0.3em] font-extrabold text-slate-400">Torneo Parroquial 2026</p>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="flex items-center bg-slate-100/50 p-1 rounded-2xl border border-slate-200/60">
+                <a href="index.html" class="px-5 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider transition-all bg-white text-slate-900 shadow-sm border border-slate-200/50">
+                    Resultados
+                </a>
+                <a href="jugadores.html" class="px-5 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider text-slate-400 hover:text-slate-900 transition-all">
+                    Jugadores
+                </a>
+                <a href="disciplina.html" class="px-5 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider text-slate-400 hover:text-slate-900 transition-all">
+                    Disciplina
+                </a>
+                <div class="w-[1px] h-4 bg-slate-200 mx-2"></div>
+                <a href="administracion.html" class="px-5 py-2 rounded-xl text-[11px] font-black uppercase tracking-wider text-slate-400 hover:text-slate-900 transition-all">
+                    <i class="fas fa-lock mr-2 text-[10px]"></i>Admin
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="max-w-5xl mx-auto">
+        <header class="mb-10">
+            <h1 class="text-4xl font-[800] text-slate-900 tracking-tighter italic">Panel Disciplinario.</h1>
+            <p class="text-slate-500 text-sm mt-2 font-medium">Control preventivo de sanciones y elegibilidad.</p>
+        </header>
+
+        <div class="bg-white rounded-[24px] shadow-sm border border-slate-200 overflow-hidden">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-50/50 border-b border-slate-100">
+                        <th class="p-6 text-[10px] font-extrabold text-slate-400 uppercase tracking-widest">Atleta</th>
+                        <th class="p-6 text-[10px] font-extrabold text-slate-400 uppercase tracking-widest">Club</th>
+                        <th class="p-6 text-[10px] font-extrabold text-slate-400 uppercase tracking-widest text-center">Infracción</th>
+                        <th class="p-6 text-[10px] font-extrabold text-slate-400 uppercase tracking-widest">Sanción</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-50">
+                    <tr class="hover:bg-slate-50/30 transition-colors">
+                        <td class="p-6">
+                            <p class="font-bold text-slate-800 italic">Juan Pérez</p>
+                            <span class="text-[10px] text-slate-400 font-medium tracking-tight">ID: #0042</span>
+                        </td>
+                        <td class="p-6 text-slate-600 text-sm font-semibold">Deportivo Puná</td>
+                        <td class="p-6">
+                            <div class="flex justify-center gap-1.5">
+                                <div class="w-3 h-5 bg-amber-400 rounded-[2px] shadow-sm border border-amber-500/20"></div>
+                                <div class="w-3 h-5 bg-amber-400 rounded-[2px] shadow-sm border border-amber-500/20"></div>
+                            </div>
+                        </td>
+                        <td class="p-6">
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[9px] font-black tracking-tighter bg-red-50 text-red-600 border border-red-100 uppercase">
+                                Suspendido · 1 Fecha
+                            </span>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50/30 transition-colors">
+                        <td class="p-6">
+                            <p class="font-bold text-slate-800 italic">Roberto M.</p>
+                            <span class="text-[10px] text-slate-400 font-medium tracking-tight">ID: #0089</span>
+                        </td>
+                        <td class="p-6 text-slate-600 text-sm font-semibold">Isla Unida</td>
+                        <td class="p-6 text-center">
+                            <div class="inline-block w-3 h-5 bg-red-600 rounded-[2px] shadow-sm border border-red-700/20"></div>
+                        </td>
+                        <td class="p-6">
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-[9px] font-black tracking-tighter bg-red-50 text-red-600 border border-red-100 uppercase">
+                                Suspendido · 2 Fechas
+                            </span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="mt-8 flex items-center justify-between px-6 py-4 bg-slate-900 rounded-2xl">
+            <div class="flex items-center gap-3">
+                <div class="w-2 h-2 bg-indigo-400 rounded-full animate-pulse"></div>
+                <p class="text-[11px] font-bold text-slate-300 uppercase tracking-widest">Protección Automática Activa</p>
+            </div>
+            <p class="text-[10px] text-slate-500 font-medium max-w-xs text-right leading-tight">
+                El sistema restringe la inscripción en hojas de vocalía para jugadores con estado sancionado.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
